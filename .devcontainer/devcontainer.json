@@ -1,9 +1,12 @@
 {
   "name": "ga2-b2afa8",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+
   "features": {
     "ghcr.io/devcontainers/features/python:1": {}
   },
+
   "customizations": {
     "vscode": {
       "extensions": [
@@ -12,5 +15,6 @@
       ]
     }
   },
+
   "postCreateCommand": "uv pip install fastapi"
 }
